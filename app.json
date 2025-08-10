@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Emperor Chat",
+    "slug": "emperor-chat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0B10"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.yourname.emperorchat"
+    },
+    "userInterfaceStyle": "automatic"
+  }
+}
